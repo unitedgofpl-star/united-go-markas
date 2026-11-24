@@ -803,7 +803,36 @@
    "facebook": null,
    "dry_run": false,
    "finished": "2026-11-24T05:36:59+07:00"
+  },
+  {
+   "id": "20261125_040428_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels FYP",
+   "started": "2026-11-25T04:04:28+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 04:04 WIB (langsung)",
+     "ok": true,
+     "t": "2026-11-25T04:04:28+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Berita dipilih: Why was Yoro's red card overturned? (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-25T04:04:29+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "AI tidak memberi naskah yang valid (cadangan)",
+     "ok": false,
+     "t": "2026-11-25T04:05:39+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-11-25T04:05:40+07:00"
   }
  ],
- "updated": "2026-11-24T05:36:59+07:00"
+ "updated": "2026-11-25T04:05:40+07:00"
 }
