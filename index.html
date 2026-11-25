@@ -120,10 +120,13 @@
    ====================================================================== */
 const LIVE_URL = 'https://united-go-bot.arifansklub.workers.dev/live';
 const AGENT_OF = {manager:'raka',scout:'dimas',writer:'sari',designer:'bima',monetizer:'tari',publisher:'yoga',analyst:'nadia',community:'fajar',reels:'reza'};
-const CAL = {0:['mu_news','fpl_differential','mu_news','engagement_poll'],1:['mu_news','price_watch','mu_news','engagement_poll'],
-  2:['mu_news','fixture_preview','mu_news','engagement_poll'],3:['mu_news','fpl_captain','mu_news','price_watch'],
-  4:['mu_news','fpl_differential','mu_news','promo_tool'],5:['mu_news','fpl_captain','mu_news','engagement_poll'],6:['mu_news','price_watch','mu_news','engagement_poll']};
-const SLOTS = ['08:00','12:00','16:00','19:00'];
+// 8 konten/hari — sama dengan config.yaml & worker.js. [06:30, 12:00, 15:30, 19:00, 20:30-FPL]
+const CAL = {0:['mu_news','mu_news','engagement_poll','mu_news','price_watch'],1:['mu_news','mu_news','mu_news','mu_news','fpl_differential'],
+  2:['mu_news','mu_news','fixture_preview','mu_news','price_watch'],3:['mu_news','mu_news','engagement_poll','mu_news','fpl_differential'],
+  4:['mu_news','mu_news','promo_tool','mu_news','fpl_captain'],5:['mu_news','mu_news','fixture_preview','mu_news','fpl_captain'],6:['mu_news','mu_news','engagement_poll','mu_news','price_watch']};
+const JADWAL = [{t:'06:30',type:'gambar',slot:0},{t:'09:00',type:'video',ke:1},{t:'12:00',type:'gambar',slot:1},{t:'15:30',type:'gambar',slot:2},
+  {t:'17:30',type:'video',ke:2},{t:'19:00',type:'gambar',slot:3},{t:'20:30',type:'fpl',slot:4},{t:'21:30',type:'video',ke:3}];
+const VIDEO = {1:'Reels Berita Terbaru',2:'Reels Laga & Data',3:'Reels Transfer & Opini'};
 const KIND = {mu_news:'Berita MU',fpl_captain:'Kapten FPL',fpl_differential:'Differential FPL',price_watch:'Price Watch',fixture_preview:'Preview Laga',engagement_poll:'Polling Debat',promo_tool:'Promo FPL Squad Hack'};
 const HARI = ['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
 const TEAMS = {office:['raka','dimas','sari','bima','tari','yoga'], reels:['raka','dimas','reza'], reply:['fajar'], analyze:['nadia','raka']};
@@ -596,21 +599,23 @@ function animate(){
 const $=id=>document.getElementById(id);
 function wib(){ const d=new Date(Date.now()+7*3600e3); return {d,wd:(d.getUTCDay()+6)%7,hm:d.getUTCHours()*60+d.getUTCMinutes(),hh:d.getUTCHours(),date:d.toISOString().slice(0,10)}; }
 let allRuns=[];
-function dayItems(wd){ const it=(CAL[wd]||[]).map((k,i)=>({t:SLOTS[i],label:KIND[k],who:k==='mu_news'?'Dimas · Sari · Bima · Yoga':'Sari · Bima · Yoga',task:'post'}));
-  it.push({t:'18:00',label:'Reels FYP',who:'Reza',task:'reels'}); if(wd===0) it.push({t:'09:00',label:'Laporan mingguan',who:'Nadia',task:'analyze'});
+function dayItems(wd){ const it=JADWAL.map(j=>{ if(j.type==='video') return {t:j.t,label:'🎬 '+VIDEO[j.ke],who:'Reza',task:'reels'};
+    const k=(CAL[wd]||[])[j.slot]; return {t:j.t,label:(j.type==='fpl'?'⚽ ':'🖼️ ')+KIND[k],who:k==='mu_news'?'Dimas · Sari · Bima · Yoga':'Sari · Bima · Yoga',task:'post'}; });
+  if(wd===0) it.push({t:'10:15',label:'📊 Laporan mingguan',who:'Nadia',task:'analyze'});
   return it.sort((a,b)=>a.t.localeCompare(b.t)); }
 function renderSched(){
   const n=wib(); $('hari').textContent=HARI[n.wd].toUpperCase()+' · '+n.date.slice(8)+'/'+n.date.slice(5,7);
   const runs=allRuns.filter(r=>String(r.started||'').slice(0,10)===n.date);
-  let nextSet=false; const rows=[];
+  let nextSet=false; const rows=[]; const used=new Set();
   dayItems(n.wd).forEach(it=>{ const m=+it.t.slice(0,2)*60+ +it.t.slice(3);
-    const done=runs.find(r=>(it.task==='reels'?r.task==='reels':r.task!=='reels') && Math.abs((+String(r.started).slice(11,13)*60+ +String(r.started).slice(14,16))-m)<=180 && !r.error);
-    let ic='⏳', cls=''; if(done) ic='✅'; else if(m<n.hm-30) ic='⚠️'; else if(!nextSet){ ic='▶️'; cls='next'; nextSet=true; }
+    const st=r=>+String(r.started).slice(11,13)*60+ +String(r.started).slice(14,16);
+    const done=runs.find(r=>!used.has(r) && (it.task==='reels'?r.task==='reels':r.task!=='reels') && st(r)>=m-5 && st(r)<=m+75 && !r.error && used.add(r));
+    let ic='⏳', cls=''; if(done) ic='✅'; else if(m<n.hm-40) ic='⚠️'; else if(!nextSet){ ic='▶️'; cls='next'; nextSet=true; }
     const left = cls==='next' ? ` · ${Math.max(0,m-n.hm)} mnt lagi` : '';
     rows.push({ic,cls,...it,left}); });
   $('today').innerHTML=rows.map(r=>`<div class="sitem ${r.cls}"><span>${r.ic}</span><span class="t">${r.t}</span><span>${r.label}<div class="w">${r.who}${r.left}</div></span></div>`).join('')
     +`<div class="sitem"><span>💬</span><span class="t">5 mnt</span><span>Balas komentar IG & FB<div class="w">Fajar · otomatis</div></span></div>`;
-  $('week').innerHTML=HARI.map((h,d)=>`<div class="${d===n.wd?'today':''}">${h}: ${KIND[CAL[d][1]]} · ${KIND[CAL[d][3]]}</div>`).join('')+`<div>Tiap hari: 08:00 & 16:00 Berita MU · 18:00 Reels</div>`;
+  $('week').innerHTML=HARI.map((h,d)=>`<div class="${d===n.wd?'today':''}">${h}: ${KIND[CAL[d][2]]} · ${KIND[CAL[d][4]]}</div>`).join('')+`<div>Tiap hari: 06:30, 12:00, 19:00 Berita MU · 09:00, 17:30, 21:30 Reels · 20:30 FPL</div>`;
   drawBoard(rows,n);
 }
 function drawBoard(rows,n){
@@ -618,9 +623,10 @@ function drawBoard(rows,n){
   const bg=g.createLinearGradient(0,0,0,h); bg.addColorStop(0,'#1c0805'); bg.addColorStop(1,'#0c0403'); g.fillStyle=bg; g.fillRect(0,0,w,h);
   g.fillStyle='#da291c'; g.fillRect(0,0,w,92); g.fillStyle='#fff'; g.font='58px Anton'; g.fillText('JADWAL KONTEN',30,66);
   g.font='600 26px Inter'; g.fillStyle='#fbe122'; g.textAlign='right'; g.fillText(`${HARI[n.wd]} · ${String(n.hh).padStart(2,'0')}:${String(n.hm%60).padStart(2,'0')} WIB`,w-30,58); g.textAlign='left';
-  rows.forEach((r,i)=>{ const y=150+i*78; if(r.cls){ g.fillStyle='rgba(251,225,34,.16)'; g.fillRect(16,y-48,w-32,70); }
-    g.font='bold 40px Inter'; g.fillStyle=r.cls?'#fbe122':'#fff'; g.fillText(r.t,40,y); g.font='600 36px Inter'; g.fillStyle='#fff'; g.fillText(r.label,190,y);
-    g.font='500 22px Inter'; g.fillStyle='#d9c9bd'; g.fillText(r.who+r.left,190,y+26); g.font='40px sans-serif'; g.fillText(r.ic,w-80,y); });
+  const gap=rows.length>8?52:57;
+  rows.forEach((r,i)=>{ const y=136+i*gap; if(r.cls){ g.fillStyle='rgba(251,225,34,.16)'; g.fillRect(16,y-34,w-32,gap-4); }
+    g.font='bold 30px Inter'; g.fillStyle=r.cls?'#fbe122':'#fff'; g.fillText(r.t,36,y); g.font='600 28px Inter'; g.fillStyle='#fff'; g.fillText(r.label.replace(/^\S+ /,''),150,y);
+    g.font='500 17px Inter'; g.fillStyle='#d9c9bd'; g.fillText(r.who+r.left,150,y+18); g.font='30px sans-serif'; g.fillText(r.ic,w-70,y); });
   g.font='500 24px Inter'; g.fillStyle='#d9c9bd'; g.fillText('💬 Fajar membalas komentar IG & FB tiap 5 menit',40,h-28);
   boardTex.needsUpdate=true;
 }
