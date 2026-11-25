@@ -120,13 +120,13 @@
    ====================================================================== */
 const LIVE_URL = 'https://united-go-bot.arifansklub.workers.dev/live';
 const AGENT_OF = {manager:'raka',scout:'dimas',writer:'sari',designer:'bima',monetizer:'tari',publisher:'yoga',analyst:'nadia',community:'fajar',reels:'reza'};
-// 8 konten/hari — sama dengan config.yaml & worker.js. [06:30, 12:00, 15:30, 19:00, 20:30-FPL]
+// 6 konten/hari — sama dengan config.yaml & worker.js. [06:30, 12:00, 15:30, 19:00, 20:30-FPL]
 const CAL = {0:['mu_news','mu_news','engagement_poll','mu_news','price_watch'],1:['mu_news','mu_news','mu_news','mu_news','fpl_differential'],
   2:['mu_news','mu_news','fixture_preview','mu_news','price_watch'],3:['mu_news','mu_news','engagement_poll','mu_news','fpl_differential'],
   4:['mu_news','mu_news','promo_tool','mu_news','fpl_captain'],5:['mu_news','mu_news','fixture_preview','mu_news','fpl_captain'],6:['mu_news','mu_news','engagement_poll','mu_news','price_watch']};
-const JADWAL = [{t:'06:30',type:'gambar',slot:0},{t:'09:00',type:'video',ke:1},{t:'12:00',type:'gambar',slot:1},{t:'15:30',type:'gambar',slot:2},
-  {t:'17:30',type:'video',ke:2},{t:'19:00',type:'gambar',slot:3},{t:'20:30',type:'fpl',slot:4},{t:'21:30',type:'video',ke:3}];
-const VIDEO = {1:'Reels Berita Terbaru',2:'Reels Laga & Data',3:'Reels Transfer & Opini'};
+const JADWAL = [{t:'06:30',type:'gambar',slot:0},{t:'12:00',type:'gambar',slot:1},{t:'15:30',type:'gambar',slot:2},
+  {t:'17:30',type:'video',ke:0},{t:'19:00',type:'gambar',slot:3},{t:'20:30',type:'fpl',slot:4}];
+const VIDEO = {0:'Reels Harian',1:'Reels Berita Terbaru',2:'Reels Laga & Data',3:'Reels Transfer & Opini'};
 const KIND = {mu_news:'Berita MU',fpl_captain:'Kapten FPL',fpl_differential:'Differential FPL',price_watch:'Price Watch',fixture_preview:'Preview Laga',engagement_poll:'Polling Debat',promo_tool:'Promo FPL Squad Hack'};
 const HARI = ['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
 const TEAMS = {office:['raka','dimas','sari','bima','tari','yoga'], reels:['raka','dimas','reza'], reply:['fajar'], analyze:['nadia','raka']};
@@ -615,7 +615,7 @@ function renderSched(){
     rows.push({ic,cls,...it,left}); });
   $('today').innerHTML=rows.map(r=>`<div class="sitem ${r.cls}"><span>${r.ic}</span><span class="t">${r.t}</span><span>${r.label}<div class="w">${r.who}${r.left}</div></span></div>`).join('')
     +`<div class="sitem"><span>💬</span><span class="t">5 mnt</span><span>Balas komentar IG & FB<div class="w">Fajar · otomatis</div></span></div>`;
-  $('week').innerHTML=HARI.map((h,d)=>`<div class="${d===n.wd?'today':''}">${h}: ${KIND[CAL[d][2]]} · ${KIND[CAL[d][4]]}</div>`).join('')+`<div>Tiap hari: 06:30, 12:00, 19:00 Berita MU · 09:00, 17:30, 21:30 Reels · 20:30 FPL</div>`;
+  $('week').innerHTML=HARI.map((h,d)=>`<div class="${d===n.wd?'today':''}">${h}: ${KIND[CAL[d][2]]} · ${KIND[CAL[d][4]]}</div>`).join('')+`<div>Tiap hari: 06:30, 12:00, 19:00 Berita MU · 17:30 Reels · 20:30 FPL</div>`;
   drawBoard(rows,n);
 }
 function drawBoard(rows,n){
