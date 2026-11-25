@@ -1,64 +1,7 @@
 {
- "updated": "2026-11-25T16:51:08+07:00",
+ "updated": "2026-11-25T21:14:23+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261121_2010_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-11-21T20:10:47+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:10 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-11-21T20:10:47+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-21T20:10:47+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten GW12\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-21T20:12:57+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-21T20:12:59+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-21T20:12:59+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-21T20:14:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Rekomendasi Kapten GW12",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Managers FPL! Udah nentuin ban kapten buat GW12 belum? Nicolas Jackson jelas jadi opsi paling gacor karena cuma ngelawan Ipswich Town tandang. Kepemilikan udah 35.7%, bakal ngeri kalau diem aja tanpa dia! Buat yang suka beda, Evanilson bisa jadi alternatif asoy. Kalau Barry mending di-bench dulu ya, lawan Liverpool berat bro. Siapa nih yang bakal jadi jagoan kalian pekan ini? Coba drop nama kapten kalian di komentar!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 ",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261121_2010.jpg",
-   "facebook": "102254338861969_1169669748785614",
-   "instagram": "18127413559912884",
-   "dry_run": false,
-   "finished": "2026-11-21T20:14:11+07:00"
-  },
   {
    "id": "20261121_2337_mu_news",
    "task": "post",
@@ -1098,6 +1041,63 @@
    "instagram": "17966905332246907",
    "dry_run": false,
    "finished": "2026-11-25T16:51:08+07:00"
+  },
+  {
+   "id": "20261125_2111_mu_news",
+   "task": "draft",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-11-25T21:11:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 21:11 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-25T21:11:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-25T21:11:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"McBurnie atau Evanilson?\" (cadangan)",
+     "ok": true,
+     "t": "2026-11-25T21:14:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-25T21:14:19+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-25T21:14:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-11-25T21:14:19+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "McBurnie atau Evanilson?",
+   "llm": "cadangan",
+   "caption": "Voting dibuka! 🗳️ Siapa lebih layak di skuad kamu GW12?\n\n🅰️ McBurnie (vs CRY (A) · laga mudah)\n🅱️ Evanilson (vs FUL (A) · laga sedang)\nKomen A atau B!\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW12",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261125_2111.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-11-25T21:14:23+07:00"
   }
  ]
 }
