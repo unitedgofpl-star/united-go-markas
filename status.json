@@ -1,70 +1,7 @@
 {
- "updated": "2026-11-25T09:27:21+07:00",
+ "updated": "2026-11-25T16:51:08+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261121_1508_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-21T15:08:49+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:08 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-21T15:08:49+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-21T15:08:51+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cost of Man Utd hiring and firing managers nears\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-21T15:12:27+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-21T15:23:58+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-21T15:23:58+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-21T15:24:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-21T15:24:56+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Cost of Man Utd hiring and firing managers nears",
-   "llm": "gemini-flash-latest",
-   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261121_1508.jpg",
-   "facebook": "102254338861969_1169439178808671",
-   "instagram": "18135788365809323",
-   "dry_run": false,
-   "finished": "2026-11-21T15:24:56+07:00"
-  },
   {
    "id": "20261121_2010_fpl_captain",
    "task": "post",
@@ -1098,6 +1035,69 @@
    "dry_run": false,
    "cover": "covers/20261125_0926.jpg",
    "finished": "2026-11-25T09:27:21+07:00"
+  },
+  {
+   "id": "20261125_1642_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-25T16:42:20+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 16:42 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-25T16:42:20+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-25T16:42:21+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Are Manchester United this season's Tottenham?\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-11-25T16:43:28+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-25T16:49:49+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-25T16:49:49+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-25T16:51:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-25T16:51:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Are Manchester United this season's Tottenham?",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261125_1642.jpg",
+   "facebook": "102254338861969_1173679115051344",
+   "instagram": "17966905332246907",
+   "dry_run": false,
+   "finished": "2026-11-25T16:51:08+07:00"
   }
  ]
 }
