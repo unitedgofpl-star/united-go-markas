@@ -1,65 +1,7 @@
 {
- "updated": "2026-11-28T19:03:34+07:00",
+ "updated": "2026-11-28T20:21:37+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261124_0821_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-24T08:21:35+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 08:21 WIB: Kabar MU — topik: baleba",
-     "ok": true,
-     "t": "2026-11-24T08:21:35+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-24T08:21:36+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"What is the root cause of Man Utd’s poor defence\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-24T08:21:51+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-24T08:23:19+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-24T08:23:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-11-24T08:23:19+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "baleba",
-   "gw": 12,
-   "title": "What is the root cause of Man Utd’s poor defence",
-   "llm": "gemini-flash-latest",
-   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261124_0821.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-11-24T08:23:22+07:00"
-  },
   {
    "id": "20261124_1746_mu_news",
    "task": "post",
@@ -1192,6 +1134,64 @@
    "instagram": "18124134482062947",
    "dry_run": false,
    "finished": "2026-11-28T19:03:34+07:00"
+  },
+  {
+   "id": "20261128_2020_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-28T20:20:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:20 WIB: Kabar MU — topik: match day Manchester united vs Bournemouth",
+     "ok": true,
+     "t": "2026-11-28T20:20:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-11-28T20:20:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pochettino Jalani Debut Kandang\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T20:21:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-28T20:21:33+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-28T20:21:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-11-28T20:21:33+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "match day Manchester united vs Bournemouth",
+   "gw": 13,
+   "title": "Pochettino Jalani Debut Kandang",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Hari pertandingan yang seru akhirnya tiba nih buat kita semua. Di Old Trafford, Mauricio Pochettino bakal menjalani debut kandangnya sebagai juru taktik MU buat ngincar kemenangan perdana ngelawan Brentford. Sayangnya, ada sedikit drama karena Bruno Fernandes lagi diragukan tampil akibat virus, sementara Marcus Rashford juga masih absen. Tapi tenang, ada kabar baik karena Luke Shaw punya kans buat balik starter! Kira-kira skuad kita bakal mulus nggak nih ngamanin tiga poin di ka",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261128_2020.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-11-28T20:21:37+07:00"
   }
  ]
 }
