@@ -1,61 +1,7 @@
 {
- "updated": "2026-11-28T20:33:19+07:00",
+ "updated": "2026-11-29T06:33:18+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261125_0257_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-25T02:57:56+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:57 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-25T02:57:56+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-25T02:57:57+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"KARTU MERAH YORO DIBATALKAN\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-25T02:58:53+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-25T02:59:17+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-25T02:59:17+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Al6XVstT0RRYrkS4ktjsbk-\"}}",
-     "ok": false,
-     "t": "2026-11-25T02:59:18+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Al6XVstT0RRYrkS4ktjsbk-\"}}",
-   "gw": 12,
-   "title": "KARTU MERAH YORO DIBATALKAN",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada kabar seputar Leny Yoro nih, pendukung Setan Merah! Kartu merah yang sempat dia terima pas lawan Liverpool akhirnya resmi dibatalkan. Tapi, kepala wasit Howard Webb ternyata tetap ngerasa kalau keputusan awal buat ngusir bek kita itu udah bener. Wah, gimana nih menurut kalian soal keputusan ini? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterU",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "cover": "covers/20261125_0257.jpg",
-   "finished": "2026-11-25T02:59:19+07:00"
-  },
   {
    "id": "20261125_0440_mu_news",
    "task": "post",
@@ -1185,6 +1131,69 @@
    "instagram": "18383165218240365",
    "dry_run": false,
    "finished": "2026-11-28T20:33:19+07:00"
+  },
+  {
+   "id": "20261129_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-29T06:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-29T06:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 331 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-11-29T06:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Makin Parah Saja\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-29T06:31:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-29T06:32:18+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-29T06:32:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-29T06:33:12+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-29T06:33:18+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Makin Parah Saja",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget Reds! Performa Manchester United bener-bener bikin ngelus dada setelah dibantai Brentford di Old Trafford. Masalah bertubi-tubi bikin suporter pundung, apalagi rekor kebobolan yang makin ngeri. Apakah kita beneran masuk zona degradasi musim ini? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #M",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261129_0631.jpg",
+   "facebook": "102254338861969_1177574254661830",
+   "instagram": "18165742519496563",
+   "dry_run": false,
+   "finished": "2026-11-29T06:33:18+07:00"
   }
  ]
 }
