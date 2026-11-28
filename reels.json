@@ -1,65 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261115_074138_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels FYP · Rashford",
-   "started": "2026-11-15T07:41:38+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 07:41 WIB — topik: Rashford (draft)",
-     "ok": true,
-     "t": "2026-11-15T07:41:38+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Berita dipilih: Tearful Pochettino on 'difficult' decision to leave USA for Man Utd (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-15T07:41:39+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Pochettino Resmi Latih Manchester United\": hook + 4 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-15T07:46:21+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 32 dtk",
-     "ok": true,
-     "t": "2026-11-15T07:46:37+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 4 foto, 2 latar desain",
-     "ok": true,
-     "t": "2026-11-15T07:47:06+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 32 dtk 1080×1920 dirender (84 dtk)",
-     "ok": true,
-     "t": "2026-11-15T07:48:29+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-15T07:48:36+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Pochettino Resmi Latih Manchester United",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261115_074829.jpg",
-   "seconds": 32,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-15T07:48:36+07:00"
-  },
-  {
    "id": "20261116_003833_reels",
    "task": "reels",
    "kind": "reels",
@@ -838,7 +779,73 @@
    "facebook": "https://www.facebook.com/reel/2162838380989897",
    "dry_run": false,
    "finished": "2026-11-27T17:35:00+07:00"
+  },
+  {
+   "id": "20261128_173116_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-28T17:31:16+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-11-28T17:31:16+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-11-28T17:31:16+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd trigger Fernandes' one-year contract extension (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-28T17:31:18+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Kontrak Baru Bruno Fernandes Diaktifkan MU\": hook + 4 adegan, kartu form, skor (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T17:32:15+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 32 dtk",
+     "ok": true,
+     "t": "2026-11-28T17:32:34+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual bebas lisensi: 0 video, 3 foto, 3 latar desain",
+     "ok": true,
+     "t": "2026-11-28T17:32:45+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 32 dtk 1080×1920 dirender dengan Remotion (71 dtk)",
+     "ok": true,
+     "t": "2026-11-28T17:33:56+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-11-28T17:34:53+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Kontrak Baru Bruno Fernandes Diaktifkan MU",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261128_173356.jpg",
+   "seconds": 32,
+   "instagram": "https://www.instagram.com/reel/DgSDP64q6qB/",
+   "facebook": "https://www.facebook.com/reel/1457956659864180",
+   "dry_run": false,
+   "finished": "2026-11-28T17:34:53+07:00"
   }
  ],
- "updated": "2026-11-27T17:35:00+07:00"
+ "updated": "2026-11-28T17:34:53+07:00"
 }
