@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261117_035431_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels FYP",
-   "started": "2026-11-17T03:54:31+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 03:54 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-17T03:54:31+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Berita dipilih: Could Pochettino bring USA players to Man Utd? (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-17T03:54:32+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Pochettino Incar Pemain Lama ke United?\": hook + 3 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-17T03:55:25+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 28 dtk",
-     "ok": true,
-     "t": "2026-11-17T03:55:39+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 3 foto, 2 latar desain",
-     "ok": true,
-     "t": "2026-11-17T03:55:55+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 28 dtk 1080×1920 dirender (80 dtk)",
-     "ok": true,
-     "t": "2026-11-17T03:57:16+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Gagal: Reels gagal diposting: IG: https://graph.facebook.com/v21.0/17841445659829493/media: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user ch",
-     "ok": false,
-     "t": "2026-11-17T03:57:18+07:00"
-    }
-   ],
-   "error": "Reels gagal diposting: IG: https://graph.facebook.com/v21.0/17841445659829493/media: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthExc",
-   "title": "Pochettino Incar Pemain Lama ke United?",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261117_035716.jpg",
-   "seconds": 28,
-   "instagram": null,
-   "facebook": null,
-   "dry_run": false,
-   "finished": "2026-11-17T03:57:18+07:00"
-  },
-  {
    "id": "20261118_024351_reels",
    "task": "reels",
    "kind": "reels",
@@ -894,7 +834,73 @@
    "draft": true,
    "dry_run": true,
    "finished": "2026-11-29T10:50:39+07:00"
+  },
+  {
+   "id": "20261129_173112_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-29T17:31:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-11-29T17:31:12+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
+     "ok": true,
+     "t": "2026-11-29T17:31:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 2 (Laga & Data) — berita: Man United are rotten to the core and history won’t save them (independent.co.uk)",
+     "ok": true,
+     "t": "2026-11-29T17:31:14+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Hancur Lebur, Sejarah Tak Menolong!\" · gaya DEBAT: hook + 5 adegan, kartu kutipan (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-29T17:32:37+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 40 dtk",
+     "ok": true,
+     "t": "2026-11-29T17:32:58+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 7 foto berita/pemain, 0 video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-29T17:35:18+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 40 dtk 1080×1920 dirender dengan Remotion (47 dtk)",
+     "ok": true,
+     "t": "2026-11-29T17:36:05+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-11-29T17:36:54+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Hancur Lebur, Sejarah Tak Menolong!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261129_173605.jpg",
+   "seconds": 40,
+   "instagram": "https://www.instagram.com/reel/DgUoSTJtTvT/",
+   "facebook": "https://www.facebook.com/reel/2108141246489745",
+   "dry_run": false,
+   "finished": "2026-11-29T17:36:54+07:00"
   }
  ],
- "updated": "2026-11-29T10:50:39+07:00"
+ "updated": "2026-11-29T17:36:54+07:00"
 }
