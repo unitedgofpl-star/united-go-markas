@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261118_024351_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels FYP",
-   "started": "2026-11-18T02:43:51+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 02:43 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-18T02:43:51+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Berita dipilih: Madrid-bound Gabriel posts farewell Man Utd message (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-18T02:43:52+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Wonderkid MU Cabut ke Madrid\": hook + 4 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-18T02:44:50+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 29 dtk",
-     "ok": true,
-     "t": "2026-11-18T02:45:09+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 1 foto, 5 latar desain",
-     "ok": true,
-     "t": "2026-11-18T02:45:57+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 29 dtk 1080×1920 dirender dengan Remotion (110 dtk)",
-     "ok": true,
-     "t": "2026-11-18T02:47:47+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-18T02:48:45+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Wonderkid MU Cabut ke Madrid",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261118_024747.jpg",
-   "seconds": 29,
-   "instagram": "https://www.instagram.com/reel/Df2t4eyNtNy/",
-   "facebook": "https://www.facebook.com/reel/1128041463267315",
-   "dry_run": false,
-   "finished": "2026-11-18T02:48:45+07:00"
-  },
-  {
    "id": "20261119_021946_reels",
    "task": "reels",
    "kind": "reels",
@@ -900,7 +840,72 @@
    "facebook": "https://www.facebook.com/reel/2108141246489745",
    "dry_run": false,
    "finished": "2026-11-29T17:36:54+07:00"
+  },
+  {
+   "id": "20261129_203749_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-29T20:37:49+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 20:37 WIB (draft)",
+     "ok": true,
+     "t": "2026-11-29T20:37:49+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
+     "ok": true,
+     "t": "2026-11-29T20:37:50+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 2 (Laga & Data) — berita: Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he’s the only one’ (football365.com)",
+     "ok": true,
+     "t": "2026-11-29T20:37:53+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Shea Lacey Harus Jadi Starter MU!\" · gaya DEBAT: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-29T20:37:57+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 33 dtk",
+     "ok": true,
+     "t": "2026-11-29T20:38:34+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 6 foto berita/pemain, 0 video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-29T20:39:44+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (52 dtk)",
+     "ok": true,
+     "t": "2026-11-29T20:40:36+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
+     "ok": true,
+     "t": "2026-11-29T20:40:41+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Shea Lacey Harus Jadi Starter MU!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261129_204036.jpg",
+   "seconds": 34,
+   "draft": true,
+   "dry_run": true,
+   "finished": "2026-11-29T20:40:41+07:00"
   }
  ],
- "updated": "2026-11-29T17:36:54+07:00"
+ "updated": "2026-11-29T20:40:41+07:00"
 }
