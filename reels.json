@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261120_022641_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels FYP",
-   "started": "2026-11-20T02:26:41+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 02:26 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-20T02:26:41+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Berita dipilih: Pochettino's first Man Utd training session filmed by drone operator (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-20T02:26:42+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Drone Rekam Latihan Perdana Mauricio Pochettino\": hook + 4 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-20T02:27:15+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 37 dtk",
-     "ok": true,
-     "t": "2026-11-20T02:27:55+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 2 foto, 4 latar desain",
-     "ok": true,
-     "t": "2026-11-20T02:29:09+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 37 dtk 1080×1920 dirender dengan Remotion (160 dtk)",
-     "ok": true,
-     "t": "2026-11-20T02:31:49+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-20T02:32:46+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Drone Rekam Latihan Perdana Mauricio Pochettino",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261120_023149.jpg",
-   "seconds": 37,
-   "instagram": "https://www.instagram.com/reel/Df71pRkA_Vk/",
-   "facebook": "https://www.facebook.com/reel/3703659473127918",
-   "dry_run": false,
-   "finished": "2026-11-20T02:32:46+07:00"
-  },
-  {
    "id": "20261121_020130_reels",
    "task": "reels",
    "kind": "reels",
@@ -862,7 +802,72 @@
    ],
    "error": null,
    "finished": "2026-11-29T20:58:23+07:00"
+  },
+  {
+   "id": "20261130_053030_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-30T05:30:30+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 05:30 WIB (draft)",
+     "ok": true,
+     "t": "2026-11-30T05:30:30+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
+     "ok": true,
+     "t": "2026-11-30T05:30:30+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 2 (Laga & Data) — berita: Man Utd latest: Club needs better defenders, says Nev (skysports.com)",
+     "ok": true,
+     "t": "2026-11-30T05:30:31+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Dihajar Brentford Empat Gol Tanpa Balas\" · gaya LAGA: hook + 5 adegan, kartu skor (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T05:31:29+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 39 dtk",
+     "ok": true,
+     "t": "2026-11-30T05:32:07+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 7 foto berita/pemain, 0 video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-30T05:34:36+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 39 dtk 1080×1920 dirender dengan Remotion (50 dtk)",
+     "ok": true,
+     "t": "2026-11-30T05:35:26+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
+     "ok": true,
+     "t": "2026-11-30T05:35:30+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Dihajar Brentford Empat Gol Tanpa Balas",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261130_053526.jpg",
+   "seconds": 39,
+   "draft": true,
+   "dry_run": true,
+   "finished": "2026-11-30T05:35:30+07:00"
   }
  ],
- "updated": "2026-11-29T20:58:23+07:00"
+ "updated": "2026-11-30T05:35:30+07:00"
 }
