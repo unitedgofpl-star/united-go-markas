@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261122_005606_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels FYP",
-   "started": "2026-11-22T00:56:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 00:56 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-22T00:56:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Berita dipilih: Rio Ferdinand: Anfield is a cauldron for United (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-22T00:56:07+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Anfield Neraka Manchester United\": hook + 3 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-22T00:56:40+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 25 dtk",
-     "ok": true,
-     "t": "2026-11-22T00:56:53+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 3 foto, 2 latar desain",
-     "ok": true,
-     "t": "2026-11-22T00:57:27+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 25 dtk 1080×1920 dirender dengan Remotion (137 dtk)",
-     "ok": true,
-     "t": "2026-11-22T00:59:45+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-22T01:00:39+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Anfield Neraka Manchester United",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261122_005945.jpg",
-   "seconds": 25,
-   "instagram": "https://www.instagram.com/reel/DgA0syeherS/",
-   "facebook": "https://www.facebook.com/reel/2743503186099151",
-   "dry_run": false,
-   "finished": "2026-11-22T01:00:39+07:00"
-  },
-  {
    "id": "20261123_012336_reels",
    "task": "reels",
    "kind": "reels",
@@ -872,7 +812,72 @@
    "draft": true,
    "dry_run": true,
    "finished": "2026-11-30T05:39:47+07:00"
+  },
+  {
+   "id": "20261130_120004_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-30T12:00:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 12:00 WIB (draft)",
+     "ok": true,
+     "t": "2026-11-30T12:00:04+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
+     "ok": true,
+     "t": "2026-11-30T12:00:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 2 (Laga & Data) — berita: Man Utd want staggering transfer for Tottenham outcast in on-brand January signing (football365.com)",
+     "ok": true,
+     "t": "2026-11-30T12:00:06+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Incar Striker Tottenham Parah!\" · gaya TRANSFER: hook + 5 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T12:00:09+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 39 dtk",
+     "ok": true,
+     "t": "2026-11-30T12:00:25+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 7 foto berita/pemain, 0 video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-30T12:00:59+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 40 dtk 1080×1920 dirender dengan Remotion (51 dtk)",
+     "ok": true,
+     "t": "2026-11-30T12:01:50+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
+     "ok": true,
+     "t": "2026-11-30T12:01:55+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Incar Striker Tottenham Parah!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261130_120150.jpg",
+   "seconds": 40,
+   "draft": true,
+   "dry_run": true,
+   "finished": "2026-11-30T12:01:55+07:00"
   }
  ],
- "updated": "2026-11-30T05:39:47+07:00"
+ "updated": "2026-11-30T12:01:55+07:00"
 }
