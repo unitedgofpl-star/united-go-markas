@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261128_173116_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-28T17:31:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-28T17:31:16+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-11-28T17:31:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd trigger Fernandes' one-year contract extension (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-28T17:31:18+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Kontrak Baru Bruno Fernandes Diaktifkan MU\": hook + 4 adegan, kartu form, skor (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-28T17:32:15+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 32 dtk",
-     "ok": true,
-     "t": "2026-11-28T17:32:34+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 3 foto, 3 latar desain",
-     "ok": true,
-     "t": "2026-11-28T17:32:45+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 32 dtk 1080×1920 dirender dengan Remotion (71 dtk)",
-     "ok": true,
-     "t": "2026-11-28T17:33:56+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-28T17:34:53+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Kontrak Baru Bruno Fernandes Diaktifkan MU",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261128_173356.jpg",
-   "seconds": 32,
-   "instagram": "https://www.instagram.com/reel/DgSDP64q6qB/",
-   "facebook": "https://www.facebook.com/reel/1457956659864180",
-   "dry_run": false,
-   "finished": "2026-11-28T17:34:53+07:00"
-  },
-  {
    "id": "20261129_103319_reels",
    "task": "reels",
    "kind": "reels",
@@ -880,7 +814,72 @@
    "draft": true,
    "dry_run": true,
    "finished": "2026-11-30T12:49:15+07:00"
+  },
+  {
+   "id": "20261130_125136_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-30T12:51:36+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 12:51 WIB (draft)",
+     "ok": true,
+     "t": "2026-11-30T12:51:36+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-11-30T12:51:36+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’ (football365.com)",
+     "ok": true,
+     "t": "2026-11-30T12:51:38+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Pochettino Datang, MU Makin Hancur!\" · gaya BREAKING: hook + 5 adegan, kartu kutipan (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T12:51:41+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 39 dtk",
+     "ok": true,
+     "t": "2026-11-30T12:52:07+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 5 foto berita/pemain, 6 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-30T12:53:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 40 dtk 1080×1920 dirender dengan Remotion (270 dtk)",
+     "ok": true,
+     "t": "2026-11-30T12:57:50+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
+     "ok": true,
+     "t": "2026-11-30T12:57:56+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Pochettino Datang, MU Makin Hancur!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261130_125750.jpg",
+   "seconds": 40,
+   "draft": true,
+   "dry_run": true,
+   "finished": "2026-11-30T12:57:56+07:00"
   }
  ],
- "updated": "2026-11-30T12:49:15+07:00"
+ "updated": "2026-11-30T12:57:56+07:00"
 }
