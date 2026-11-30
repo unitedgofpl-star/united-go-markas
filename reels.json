@@ -1,65 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261125_210529_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels 2 · Laga & Data",
-   "started": "2026-11-25T21:05:29+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 21:05 WIB (draft)",
-     "ok": true,
-     "t": "2026-11-25T21:05:29+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 2 (Laga & Data) — berita: 'We need to start winning games' before any new contract talks (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-25T21:05:32+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Tolak Kontrak Baru Demi MU!\": hook + 4 adegan, kartu skor, form (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-25T21:06:30+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 32 dtk",
-     "ok": true,
-     "t": "2026-11-25T21:06:48+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual bebas lisensi: 0 video, 5 foto, 1 latar desain",
-     "ok": true,
-     "t": "2026-11-25T21:07:28+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 32 dtk 1080×1920 dirender dengan Remotion (165 dtk)",
-     "ok": true,
-     "t": "2026-11-25T21:10:13+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-25T21:10:18+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Tolak Kontrak Baru Demi MU!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261125_211013.jpg",
-   "seconds": 32,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-25T21:10:18+07:00"
-  },
-  {
    "id": "20261127_173125_reels",
    "task": "reels",
    "kind": "reels",
@@ -875,7 +816,72 @@
    "draft": true,
    "dry_run": true,
    "finished": "2026-11-30T12:35:33+07:00"
+  },
+  {
+   "id": "20261130_124056_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-11-30T12:40:56+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 12:40 WIB (draft)",
+     "ok": true,
+     "t": "2026-11-30T12:40:56+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-11-30T12:40:56+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Crystal Palace remain rock bottom despite grandstand finish against Hull (independent.co.uk)",
+     "ok": true,
+     "t": "2026-11-30T12:40:58+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Selamat Dari Dasar Klasemen!\" · gaya BERITA: hook + 4 adegan, kartu angka (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T12:41:01+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 33 dtk",
+     "ok": true,
+     "t": "2026-11-30T12:41:26+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 4 foto berita/pemain, 4 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-11-30T12:42:45+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 33 dtk 1080×1920 dirender dengan Remotion (86 dtk)",
+     "ok": true,
+     "t": "2026-11-30T12:44:11+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
+     "ok": true,
+     "t": "2026-11-30T12:44:16+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Selamat Dari Dasar Klasemen!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261130_124411.jpg",
+   "seconds": 33,
+   "draft": true,
+   "dry_run": true,
+   "finished": "2026-11-30T12:44:16+07:00"
   }
  ],
- "updated": "2026-11-30T12:35:33+07:00"
+ "updated": "2026-11-30T12:44:16+07:00"
 }
