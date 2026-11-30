@@ -1,70 +1,7 @@
 {
- "updated": "2026-11-30T06:34:00+07:00",
+ "updated": "2026-11-30T10:16:37+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261126_2137_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-26T21:37:51+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 21:37 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-26T21:37:51+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-26T21:37:52+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Keputusan Wasit Bikin Elus Dada\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-26T21:38:53+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-26T21:39:34+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-26T21:39:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-26T21:40:52+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-26T21:40:58+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Keputusan Wasit Bikin Elus Dada",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah sih keputusan wasit di laga kontra Sporting kemarin bikin kita semua elus dada! Mulai dari gol Amad yang dianulir sampai kejadian kontroversial lainnya bener-bener bikin 3 poin di depan mata melayang begitu saja. Manajer kita juga terang-terangan nggak habis pikir sama kepemimpinan di lapangan. Kalau posisi kalian di manajemen MU, bakal lapor resmi ke UEFA atau fokus move on aja nih Red Devils?\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bol",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261126_2137.jpg",
-   "facebook": "102254338861969_1175012204918035",
-   "instagram": "18001203306023817",
-   "dry_run": false,
-   "finished": "2026-11-26T21:40:58+07:00"
-  },
   {
    "id": "20261127_0340_mu_news",
    "task": "post",
@@ -1234,6 +1171,22 @@
    "instagram": "17980146864174680",
    "dry_run": false,
    "finished": "2026-11-30T06:34:00+07:00"
+  },
+  {
+   "id": "20261130_1016_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-11-30T10:16:08+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 30 Nov 2026",
+     "ok": true,
+     "t": "2026-11-30T10:16:36+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-11-30T10:16:37+07:00"
   }
  ]
 }
