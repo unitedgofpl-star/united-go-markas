@@ -1,71 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261129_104831_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-29T10:48:31+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 10:48 WIB (draft)",
-     "ok": true,
-     "t": "2026-11-29T10:48:31+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
-     "ok": true,
-     "t": "2026-11-29T10:48:31+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 2 (Laga & Data) — berita: Manchester United are showing all the traits of a team destined for relegation (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-29T10:48:33+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU Menuju Degradasi Parah!\" · gaya LAGA: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-29T10:48:36+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 35 dtk",
-     "ok": true,
-     "t": "2026-11-29T10:48:51+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 6 foto berita/pemain, 0 video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-29T10:49:48+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 35 dtk 1080×1920 dirender dengan Remotion (47 dtk)",
-     "ok": true,
-     "t": "2026-11-29T10:50:35+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-29T10:50:39+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU Menuju Degradasi Parah!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261129_105035.jpg",
-   "seconds": 35,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-29T10:50:39+07:00"
-  },
-  {
    "id": "20261129_173112_reels",
    "task": "reels",
    "kind": "reels",
@@ -842,7 +777,73 @@
    "facebook": "https://www.facebook.com/reel/1116365958069853",
    "dry_run": false,
    "finished": "2026-11-30T17:38:38+07:00"
+  },
+  {
+   "id": "20261201_173129_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-01T17:31:29+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-01T17:31:29+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-01T17:31:30+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd: Romano confirms striker ‘offer’ as he outlines latest transfer plan (football365.com)",
+     "ok": true,
+     "t": "2026-12-01T17:31:31+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Richarlison Ditawarkan ke Manchester United!\" · gaya TRANSFER: hook + 5 adegan, kartu transfer (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-01T17:32:37+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 38 dtk",
+     "ok": true,
+     "t": "2026-12-01T17:33:04+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 3 foto berita/pemain, 5 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-01T17:36:44+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 39 dtk 1080×1920 dirender dengan Remotion (184 dtk)",
+     "ok": true,
+     "t": "2026-12-01T17:39:48+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-01T17:40:33+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Richarlison Ditawarkan ke Manchester United!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261201_173948.jpg",
+   "seconds": 39,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1582573840293499",
+   "dry_run": false,
+   "finished": "2026-12-01T17:40:33+07:00"
   }
  ],
- "updated": "2026-11-30T17:38:38+07:00"
+ "updated": "2026-12-01T17:40:33+07:00"
 }
