@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261129_173112_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-29T17:31:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-29T17:31:12+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
-     "ok": true,
-     "t": "2026-11-29T17:31:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 2 (Laga & Data) — berita: Man United are rotten to the core and history won’t save them (independent.co.uk)",
-     "ok": true,
-     "t": "2026-11-29T17:31:14+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU Hancur Lebur, Sejarah Tak Menolong!\" · gaya DEBAT: hook + 5 adegan, kartu kutipan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-29T17:32:37+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 40 dtk",
-     "ok": true,
-     "t": "2026-11-29T17:32:58+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 7 foto berita/pemain, 0 video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-29T17:35:18+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 40 dtk 1080×1920 dirender dengan Remotion (47 dtk)",
-     "ok": true,
-     "t": "2026-11-29T17:36:05+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-29T17:36:54+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU Hancur Lebur, Sejarah Tak Menolong!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261129_173605.jpg",
-   "seconds": 40,
-   "instagram": "https://www.instagram.com/reel/DgUoSTJtTvT/",
-   "facebook": "https://www.facebook.com/reel/2108141246489745",
-   "dry_run": false,
-   "finished": "2026-11-29T17:36:54+07:00"
-  },
-  {
    "id": "20261129_203749_reels",
    "task": "reels",
    "kind": "reels",
@@ -843,7 +777,73 @@
    "facebook": "https://www.facebook.com/reel/1582573840293499",
    "dry_run": false,
    "finished": "2026-12-01T17:40:33+07:00"
+  },
+  {
+   "id": "20261202_173122_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-02T17:31:22+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-02T17:31:22+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-02T17:31:22+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Yoro red card unanimously backed by panel (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-12-02T17:31:24+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Keputusan Kartu Merah Yoro Picu Debat!\" · gaya BREAKING: hook + 4 adegan, kartu kutipan (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-02T17:32:07+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 30 dtk",
+     "ok": true,
+     "t": "2026-12-02T17:32:42+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 4 foto berita/pemain, 3 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-02T17:37:52+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 31 dtk 1080×1920 dirender dengan Remotion (175 dtk)",
+     "ok": true,
+     "t": "2026-12-02T17:40:47+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-02T17:41:46+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Keputusan Kartu Merah Yoro Picu Debat!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261202_174047.jpg",
+   "seconds": 31,
+   "instagram": "https://www.instagram.com/reel/DgcXNlSpjyX/",
+   "facebook": "https://www.facebook.com/reel/1661224509082377",
+   "dry_run": false,
+   "finished": "2026-12-02T17:41:46+07:00"
   }
  ],
- "updated": "2026-12-01T17:40:33+07:00"
+ "updated": "2026-12-02T17:41:46+07:00"
 }
