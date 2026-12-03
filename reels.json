@@ -1,71 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261129_203749_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-29T20:37:49+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 20:37 WIB (draft)",
-     "ok": true,
-     "t": "2026-11-29T20:37:49+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
-     "ok": true,
-     "t": "2026-11-29T20:37:50+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 2 (Laga & Data) — berita: Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he’s the only one’ (football365.com)",
-     "ok": true,
-     "t": "2026-11-29T20:37:53+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Shea Lacey Harus Jadi Starter MU!\" · gaya DEBAT: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-29T20:37:57+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 33 dtk",
-     "ok": true,
-     "t": "2026-11-29T20:38:34+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 6 foto berita/pemain, 0 video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-29T20:39:44+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (52 dtk)",
-     "ok": true,
-     "t": "2026-11-29T20:40:36+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-29T20:40:41+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Shea Lacey Harus Jadi Starter MU!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261129_204036.jpg",
-   "seconds": 34,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-29T20:40:41+07:00"
-  },
-  {
    "id": "20261129_205823_reels",
    "task": "reels",
    "kind": "reels",
@@ -843,7 +778,73 @@
    "facebook": "https://www.facebook.com/reel/1661224509082377",
    "dry_run": false,
    "finished": "2026-12-02T17:41:46+07:00"
+  },
+  {
+   "id": "20261203_173125_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-03T17:31:25+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-03T17:31:25+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-03T17:31:26+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Manchester United teen sensation JJ Gabriel moves step closer to Real Madrid transfer (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-03T17:31:27+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Bintang Muda MU Dibajak Real Madrid!\" · gaya TRANSFER: hook + 5 adegan, kartu transfer (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-03T17:32:32+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 39 dtk",
+     "ok": true,
+     "t": "2026-12-03T17:32:50+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 6 foto berita/pemain, 3 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-03T17:37:04+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 39 dtk 1080×1920 dirender dengan Remotion (415 dtk)",
+     "ok": true,
+     "t": "2026-12-03T17:43:59+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-03T17:44:42+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Bintang Muda MU Dibajak Real Madrid!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261203_174359.jpg",
+   "seconds": 39,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/2005112790462539",
+   "dry_run": false,
+   "finished": "2026-12-03T17:44:42+07:00"
   }
  ],
- "updated": "2026-12-02T17:41:46+07:00"
+ "updated": "2026-12-03T17:44:42+07:00"
 }
