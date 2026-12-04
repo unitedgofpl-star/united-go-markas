@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261129_205823_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels: draft dibatalkan",
-   "started": "2026-11-29T20:58:23+07:00",
-   "steps": [
-    {
-     "agent": "reels",
-     "msg": "Draft reels dibuang",
-     "ok": true,
-     "t": "2026-11-29T20:58:23+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-11-29T20:58:23+07:00"
-  },
-  {
    "id": "20261130_053030_reels",
    "task": "reels",
    "kind": "reels",
@@ -844,7 +827,73 @@
    "facebook": "https://www.facebook.com/reel/2005112790462539",
    "dry_run": false,
    "finished": "2026-12-03T17:44:42+07:00"
+  },
+  {
+   "id": "20261204_173115_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-04T17:31:15+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-04T17:31:15+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-04T17:31:15+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Man Utd: Third Red Devils chief ‘on chopping block’ as Ratcliffe considers co-sporting directors (football365.com)",
+     "ok": true,
+     "t": "2026-12-04T17:31:17+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Petinggi Ketiga MU Resmi Ditendang!\" · gaya BREAKING: hook + 4 adegan, kartu transfer (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T17:32:16+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 32 dtk",
+     "ok": true,
+     "t": "2026-12-04T17:32:31+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 3 foto berita/pemain, 4 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-04T17:39:12+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 32 dtk 1080×1920 dirender dengan Remotion (429 dtk)",
+     "ok": true,
+     "t": "2026-12-04T17:46:21+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-04T17:47:18+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Petinggi Ketiga MU Resmi Ditendang!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261204_174621.jpg",
+   "seconds": 32,
+   "instagram": "https://www.instagram.com/reel/DghhcHKTck7/",
+   "facebook": "https://www.facebook.com/reel/980304624914822",
+   "dry_run": false,
+   "finished": "2026-12-04T17:47:18+07:00"
   }
  ],
- "updated": "2026-12-03T17:44:42+07:00"
+ "updated": "2026-12-04T17:47:18+07:00"
 }
