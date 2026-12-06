@@ -1,76 +1,7 @@
 {
- "updated": "2026-12-06T20:33:19+07:00",
+ "updated": "2026-12-07T06:35:11+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261203_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-03T12:01:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-03T12:01:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 339 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-03T12:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Start Terburuk Sejak 1921!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T12:01:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-03T12:02:37+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-03T12:02:57+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-03T12:02:57+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-03T12:04:04+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-03T12:04:10+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Start Terburuk Sejak 1921!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, awal yang bener-bener bikin sport jantung buat suporter Setan Merah! 😫 Mauricio Pochettino baru aja mencatatkan rekor start terburuk manajer United dalam 105 tahun usai tumbang 2-1 di markas Newcastle. Tiga laga awal berujung kekalahan dan posisi masih nyangkut di zona merah. Untungnya suporter yang dateng jauh-jauh tetep setia nyanyiin yel-yel kebanggaan buat tim. PR-nya masih numpuk banget nih buat segera bangkit di laga penentu berikutnya. Gimana pendapat kalian, Red Devils? Bisa lolos",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261203_1201.jpg",
-   "facebook": "102254338861969_1181940840891838",
-   "instagram": "18364953274301828",
-   "dry_run": false,
-   "finished": "2026-12-03T12:04:10+07:00"
-  },
   {
    "id": "20261203_1531_engagement_poll",
    "task": "post",
@@ -1280,6 +1211,75 @@
    "instagram": "18336994516263539",
    "dry_run": false,
    "finished": "2026-12-06T20:33:19+07:00"
+  },
+  {
+   "id": "20261207_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-07T06:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-07T06:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-07T06:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Mobil Baru Kai Rooney\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-07T06:32:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-07T06:33:44+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-07T06:34:02+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-07T06:34:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-07T06:35:05+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-07T06:35:11+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Mobil Baru Kai Rooney",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, anaknya legenda MU udah gede aja nih Red Devils! 🥹 Kai Rooney baru aja lulus ujian SIM dan langsung tancap gas pakai mobil Audi barunya senilai £46k. Momen bahagianya ini sempat bikin sang ayah, Wayne Rooney, nangis haru waktu dapet kabar pas lagi ikut acara televisi di hutan. Padahal dulu Wayne mulai nyetir mobil yang beda banget pas masih remaja di Everton. Keren juga ya, langkah awal yang bagus buat wonderkid akademi kita! Gimana menurut kalian, Reds? Coba komen di bawah ya!\n\n📰 Sumber:",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261207_0631.jpg",
+   "facebook": "102254338861969_1186064523812803",
+   "instagram": "18151840381568222",
+   "dry_run": false,
+   "finished": "2026-12-07T06:35:11+07:00"
   }
  ]
 }
