@@ -1,71 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261130_120004_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-30T12:00:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 12:00 WIB (draft)",
-     "ok": true,
-     "t": "2026-11-30T12:00:04+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Laga & Data",
-     "ok": true,
-     "t": "2026-11-30T12:00:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 2 (Laga & Data) — berita: Man Utd want staggering transfer for Tottenham outcast in on-brand January signing (football365.com)",
-     "ok": true,
-     "t": "2026-11-30T12:00:06+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU Incar Striker Tottenham Parah!\" · gaya TRANSFER: hook + 5 adegan, kartu pemain (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-30T12:00:09+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 39 dtk",
-     "ok": true,
-     "t": "2026-11-30T12:00:25+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 7 foto berita/pemain, 0 video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-30T12:00:59+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 40 dtk 1080×1920 dirender dengan Remotion (51 dtk)",
-     "ok": true,
-     "t": "2026-11-30T12:01:50+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-30T12:01:55+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU Incar Striker Tottenham Parah!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261130_120150.jpg",
-   "seconds": 40,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-30T12:01:55+07:00"
-  },
-  {
    "id": "20261130_120957_reels",
    "task": "reels",
    "kind": "reels",
@@ -864,7 +799,42 @@
    ],
    "error": null,
    "finished": "2026-12-06T17:32:22+07:00"
+  },
+  {
+   "id": "20261207_173119_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-07T17:31:19+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-07T17:31:19+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-07T17:31:19+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Man Utd transfer: £12m star says yes to replacing ‘shaky’ Red Devils man in January transfer (football365.com)",
+     "ok": true,
+     "t": "2026-12-07T17:31:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "AI tidak memberi naskah yang valid (cadangan)",
+     "ok": false,
+     "t": "2026-12-07T17:33:43+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-07T17:33:45+07:00"
   }
  ],
- "updated": "2026-12-06T17:32:22+07:00"
+ "updated": "2026-12-07T17:33:45+07:00"
 }
