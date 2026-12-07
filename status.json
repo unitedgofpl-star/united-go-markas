@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-07T06:35:11+07:00",
+ "updated": "2026-12-07T10:16:22+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261203_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-03T15:31:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-03T15:31:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-03T15:31:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Gibbs-White Atau Wirtz?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T15:31:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-03T15:32:09+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-03T15:32:09+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-03T15:33:01+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Gibbs-White Atau Wirtz?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau angkut siapa buat lini tengah FPL pekan ini? Morgan Gibbs-White siap jadi pembeda buat tim lu, tapi Florian Wirtz juga lagi gacor-gacornya meski harus away ke Chelsea. Dua-duanya ketemu lawan berat nih, jadi mesti pikir matang-matang sebelum deadline transfer. Kalau lu jadi manajer, kira-kira bakal bungkus gelandang yang mana nih buat nemenin skuad utama? Coba drop pilihan andalan lu di bawah!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unit",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261203_1531.jpg",
-   "facebook": "102254338861969_1182074354211820",
-   "instagram": "18122089496467256",
-   "dry_run": false,
-   "finished": "2026-12-03T15:33:03+07:00"
-  },
   {
    "id": "20261203_1901_mu_news",
    "task": "post",
@@ -1280,6 +1223,22 @@
    "instagram": "18151840381568222",
    "dry_run": false,
    "finished": "2026-12-07T06:35:11+07:00"
+  },
+  {
+   "id": "20261207_1016_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-07T10:16:01+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 07 Dec 2026",
+     "ok": true,
+     "t": "2026-12-07T10:16:22+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-07T10:16:22+07:00"
   }
  ]
 }
