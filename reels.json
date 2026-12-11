@@ -1,71 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261130_124056_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-30T12:40:56+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 12:40 WIB (draft)",
-     "ok": true,
-     "t": "2026-11-30T12:40:56+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-11-30T12:40:56+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: Crystal Palace remain rock bottom despite grandstand finish against Hull (independent.co.uk)",
-     "ok": true,
-     "t": "2026-11-30T12:40:58+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU Selamat Dari Dasar Klasemen!\" · gaya BERITA: hook + 4 adegan, kartu angka (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-30T12:41:01+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 33 dtk",
-     "ok": true,
-     "t": "2026-11-30T12:41:26+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 4 foto berita/pemain, 4 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-30T12:42:45+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 33 dtk 1080×1920 dirender dengan Remotion (86 dtk)",
-     "ok": true,
-     "t": "2026-11-30T12:44:11+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Draft dikirim ke Telegram, menunggu persetujuan",
-     "ok": true,
-     "t": "2026-11-30T12:44:16+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU Selamat Dari Dasar Klasemen!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261130_124411.jpg",
-   "seconds": 33,
-   "draft": true,
-   "dry_run": true,
-   "finished": "2026-11-30T12:44:16+07:00"
-  },
-  {
    "id": "20261130_124613_reels",
    "task": "reels",
    "kind": "reels",
@@ -885,7 +820,42 @@
    "facebook": "https://www.facebook.com/reel/3040351539653249",
    "dry_run": false,
    "finished": "2026-12-10T17:39:08+07:00"
+  },
+  {
+   "id": "20261211_173115_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-11T17:31:15+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-11T17:31:15+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-11T17:31:15+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-11T17:31:17+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "AI tidak memberi naskah yang valid (gemini-flash-latest)",
+     "ok": false,
+     "t": "2026-12-11T17:31:59+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-11T17:32:00+07:00"
   }
  ],
- "updated": "2026-12-10T17:39:08+07:00"
+ "updated": "2026-12-11T17:32:00+07:00"
 }
