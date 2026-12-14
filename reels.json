@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261130_130000_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels: draft disetujui",
-   "started": "2026-11-30T13:00:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft reels disetujui: Pochettino Datang, MU Makin Hancur!",
-     "ok": true,
-     "t": "2026-11-30T13:00:00+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-30T13:00:52+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Pochettino Datang, MU Makin Hancur!",
-   "instagram": "https://www.instagram.com/reel/DgWtfHwRdGo/",
-   "facebook": "https://www.facebook.com/reel/2140786249865143",
-   "dry_run": false,
-   "finished": "2026-11-30T13:00:52+07:00"
-  },
-  {
    "id": "20261130_173122_reels",
    "task": "reels",
    "kind": "reels",
@@ -826,7 +799,73 @@
    "facebook": "https://www.facebook.com/reel/2415337422375832",
    "dry_run": false,
    "finished": "2026-12-13T17:40:06+07:00"
+  },
+  {
+   "id": "20261214_173131_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-14T17:31:31+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-14T17:31:31+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-14T17:31:32+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: The embarrassing Premier League table since Man Utd appointed Mauricio Pochettino (football365.com)",
+     "ok": true,
+     "t": "2026-12-14T17:31:33+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Nyaris Degradasi Bersama Mauricio Pochettino\" · gaya BERITA: hook + 5 adegan, kartu kutipan (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-14T17:32:31+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 40 dtk",
+     "ok": true,
+     "t": "2026-12-14T17:33:11+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 4 foto berita/pemain, 5 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-14T17:43:09+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 41 dtk 1080×1920 dirender dengan Remotion (186 dtk)",
+     "ok": true,
+     "t": "2026-12-14T17:46:15+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-14T17:47:11+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Nyaris Degradasi Bersama Mauricio Pochettino",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261214_174615.jpg",
+   "seconds": 41,
+   "instagram": "https://www.instagram.com/reel/Dg7RXxlJNVT/",
+   "facebook": "https://www.facebook.com/reel/1165198869229885",
+   "dry_run": false,
+   "finished": "2026-12-14T17:47:11+07:00"
   }
  ],
- "updated": "2026-12-13T17:40:06+07:00"
+ "updated": "2026-12-14T17:47:11+07:00"
 }
