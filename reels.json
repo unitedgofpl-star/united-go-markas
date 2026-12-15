@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261130_173122_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-11-30T17:31:22+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-11-30T17:31:22+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-11-30T17:31:22+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: Man Utd: Pochettino makes huge ‘transfer call’ on selling £36.5m star in January with SEVEN clubs ke (football365.com)",
-     "ok": true,
-     "t": "2026-11-30T17:31:23+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Pochettino Tolak Jual Joshua Zirkzee!\" · gaya TRANSFER: hook + 4 adegan, kartu kutipan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-30T17:32:17+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 35 dtk",
-     "ok": true,
-     "t": "2026-11-30T17:32:52+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 5 foto berita/pemain, 3 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-11-30T17:34:24+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 36 dtk 1080×1920 dirender dengan Remotion (210 dtk)",
-     "ok": true,
-     "t": "2026-11-30T17:37:54+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-11-30T17:38:38+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Pochettino Tolak Jual Joshua Zirkzee!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261130_173754.jpg",
-   "seconds": 36,
-   "instagram": null,
-   "facebook": "https://www.facebook.com/reel/1116365958069853",
-   "dry_run": false,
-   "finished": "2026-11-30T17:38:38+07:00"
-  },
-  {
    "id": "20261201_173129_reels",
    "task": "reels",
    "kind": "reels",
@@ -865,7 +799,73 @@
    "facebook": "https://www.facebook.com/reel/1165198869229885",
    "dry_run": false,
    "finished": "2026-12-14T17:47:11+07:00"
+  },
+  {
+   "id": "20261215_173217_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-15T17:32:17+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:32 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-15T17:32:17+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-15T17:32:18+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' to takeover deal (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-15T17:32:19+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU TERANCAM DEGRADASI PARAH!\" · gaya DEBAT: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-15T17:33:47+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 28 dtk",
+     "ok": true,
+     "t": "2026-12-15T17:34:14+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 3 foto berita/pemain, 4 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-15T17:39:28+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 28 dtk 1080×1920 dirender dengan Remotion (212 dtk)",
+     "ok": true,
+     "t": "2026-12-15T17:43:00+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-15T17:44:00+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU TERANCAM DEGRADASI PARAH!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261215_174300.jpg",
+   "seconds": 28,
+   "instagram": "https://www.instagram.com/reel/Dg91zG2vYb8/",
+   "facebook": "https://www.facebook.com/reel/2501207020409149",
+   "dry_run": false,
+   "finished": "2026-12-15T17:44:00+07:00"
   }
  ],
- "updated": "2026-12-14T17:47:11+07:00"
+ "updated": "2026-12-15T17:44:00+07:00"
 }
