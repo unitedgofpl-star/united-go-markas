@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261205_173124_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-05T17:31:24+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-05T17:31:24+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-12-05T17:31:24+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Wilcox sack to hand Man Utd duo ‘bigger role’ in January as two INEOS ‘concerns’ with Mitchell revea (football365.com)",
-     "ok": true,
-     "t": "2026-12-05T17:31:26+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Wilcox Dipecat, Duo MU Ambil Alih!\" · gaya BREAKING: hook + 4 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-05T17:32:26+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 33 dtk",
-     "ok": true,
-     "t": "2026-12-05T17:32:42+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 2 foto berita/pemain, 5 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-12-05T17:34:40+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (519 dtk)",
-     "ok": true,
-     "t": "2026-12-05T17:43:19+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-12-05T17:44:19+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Wilcox Dipecat, Duo MU Ambil Alih!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261205_174319.jpg",
-   "seconds": 34,
-   "instagram": "https://www.instagram.com/reel/DgkF4o3yjtl/",
-   "facebook": "https://www.facebook.com/reel/1940598880447248",
-   "dry_run": false,
-   "finished": "2026-12-05T17:44:19+07:00"
-  },
-  {
    "id": "20261206_173121_reels",
    "task": "reels",
    "kind": "reels",
@@ -772,7 +706,42 @@
    "facebook": "https://www.facebook.com/reel/1857499108849883",
    "dry_run": false,
    "finished": "2026-12-19T17:46:59+07:00"
+  },
+  {
+   "id": "20261220_173128_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-20T17:31:28+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-20T17:31:28+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-20T17:31:28+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Spies, cheats, affairs and poop: The villains of the sporting year (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-20T17:31:29+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "AI tidak memberi naskah yang valid (gemini-flash-lite-latest)",
+     "ok": false,
+     "t": "2026-12-20T17:31:56+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-20T17:31:57+07:00"
   }
  ],
- "updated": "2026-12-19T17:46:59+07:00"
+ "updated": "2026-12-20T17:31:57+07:00"
 }
