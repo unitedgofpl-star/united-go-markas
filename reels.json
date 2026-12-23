@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261208_173118_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-08T17:31:18+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-08T17:31:18+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-12-08T17:31:18+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Eric Cantona's return to Manchester was a lesson on why he was a cultural phenomenon and remains the (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-08T17:31:20+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Raja Manchester Yang Abadi\" · gaya DEBAT: hook + 4 adegan, kartu kutipan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T17:32:33+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 37 dtk",
-     "ok": true,
-     "t": "2026-12-08T17:32:55+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 4 foto berita/pemain, 5 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-12-08T17:39:20+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 37 dtk 1080×1920 dirender dengan Remotion (270 dtk)",
-     "ok": true,
-     "t": "2026-12-08T17:43:49+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-12-08T17:44:45+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Raja Manchester Yang Abadi",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261208_174349.jpg",
-   "seconds": 37,
-   "instagram": "https://www.instagram.com/reel/Dgr0U-Ah25c/",
-   "facebook": "https://www.facebook.com/reel/2366173637482433",
-   "dry_run": false,
-   "finished": "2026-12-08T17:44:45+07:00"
-  },
-  {
    "id": "20261209_173125_reels",
    "task": "reels",
    "kind": "reels",
@@ -803,7 +737,73 @@
    "facebook": "https://www.facebook.com/reel/2393902414779889",
    "dry_run": false,
    "finished": "2026-12-22T17:42:36+07:00"
+  },
+  {
+   "id": "20261223_173129_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-23T17:31:29+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-23T17:31:29+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-23T17:31:29+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes (skysports.com)",
+     "ok": true,
+     "t": "2026-12-23T17:31:31+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Perubahan Gila Mauricio Pochettino Terungkap!\" · gaya BREAKING: hook + 4 adegan (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T17:33:04+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 34 dtk",
+     "ok": true,
+     "t": "2026-12-23T17:33:45+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 1 foto berita/pemain, 5 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-23T17:38:08+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 35 dtk 1080×1920 dirender dengan Remotion (531 dtk)",
+     "ok": true,
+     "t": "2026-12-23T17:46:59+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-23T17:47:48+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Perubahan Gila Mauricio Pochettino Terungkap!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261223_174659.jpg",
+   "seconds": 35,
+   "instagram": "https://www.instagram.com/reel/DhScnELNSEF/",
+   "facebook": "https://www.facebook.com/reel/1205687308815765",
+   "dry_run": false,
+   "finished": "2026-12-23T17:47:48+07:00"
   }
  ],
- "updated": "2026-12-22T17:42:36+07:00"
+ "updated": "2026-12-23T17:47:48+07:00"
 }
