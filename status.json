@@ -1,76 +1,7 @@
 {
- "updated": "2026-12-23T15:33:52+07:00",
+ "updated": "2026-12-23T19:04:40+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261220_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-20T06:31:15+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-20T06:31:15+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-20T06:31:17+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Pantau Ollie Watkins\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T06:31:19+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-20T06:31:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-20T06:32:13+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-20T06:32:13+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T06:33:30+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-20T06:33:37+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "MU Pantau Ollie Watkins",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, bursa transfer paruh musim bakal seru nih, Reds! Manajemen MU keliatan aktif banget buat nyari tambahan amunisi baru demi memperkuat skuad di paruh kedua musim ini. Mulai dari lini serang sampai sektor bek kiri lagi dipantau serius sama tim pemandu bakat kita. Kira-kira siapa nih dari deretan nama tadi yang paling pas buat mendarat ke Old Trafford? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endors",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261220_0631.jpg",
-   "facebook": "102254338861969_1199806729105249",
-   "instagram": "18191187136421821",
-   "dry_run": false,
-   "finished": "2026-12-20T06:33:37+07:00"
-  },
   {
    "id": "20261220_1201_mu_news",
    "task": "post",
@@ -1244,6 +1175,75 @@
    "instagram": "18118686668328538",
    "dry_run": false,
    "finished": "2026-12-23T15:33:52+07:00"
+  },
+  {
+   "id": "20261223_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-23T19:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-23T19:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-23T19:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ancaman Degradasi MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T19:02:24+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-23T19:03:36+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-23T19:03:46+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-23T19:03:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T19:04:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-23T19:04:40+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Ancaman Degradasi MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget sih ini, Man United lagi di situasi sulit dan legenda sekelas Alan Shearer blak-blakan bilang tim kita bisa terancam degradasi kalau lini belakangnya gak dibenerin! Padahal di bursa transfer Januari nanti kabarnya mau belanja pemain baru buat perbaikin skuad. Menurut kalian, siapa nih pemain belakang yang paling pas dibeli buat nylametin musim ini?\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 h",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261223_1901.jpg",
+   "facebook": "102254338861969_1203454832073772",
+   "instagram": "17905645563681501",
+   "dry_run": false,
+   "finished": "2026-12-23T19:04:40+07:00"
   }
  ]
 }
