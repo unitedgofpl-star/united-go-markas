@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-24T20:33:10+07:00",
+ "updated": "2026-12-25T00:12:26+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261221_1016_analyze",
-   "task": "analyze",
-   "label": "Laporan mingguan",
-   "started": "2026-12-21T10:16:08+07:00",
-   "steps": [
-    {
-     "agent": "analyst",
-     "msg": "# Laporan Analyst United Go — 21 Dec 2026",
-     "ok": true,
-     "t": "2026-12-21T10:16:42+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-21T10:16:43+07:00"
-  },
   {
    "id": "20261221_1201_mu_news",
    "task": "post",
@@ -1244,6 +1228,63 @@
    "instagram": "18097732199301094",
    "dry_run": false,
    "finished": "2026-12-24T20:33:10+07:00"
+  },
+  {
+   "id": "20261225_0011_price_watch",
+   "task": "draft",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-25T00:11:49+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 00:11 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-25T00:11:49+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-25T00:11:49+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prediksi Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-25T00:12:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-25T00:12:22+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-25T00:12:22+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-12-25T00:12:22+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Prediksi Harga FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Pejuang FPL! 🚨 Mau tahu siapa pemain yang lagi laris manis dibeli dan dijual jelang deadline? Calvert-Lewin sama Barnes lagi banyak ditampung nih buat mendulang poin, sementara Isak malah banyak yang lepas karena performanya lagi seret. Kalau kalian sendiri, timnya udah siap buat ngebut atau malah mau minus hit nih? Coba komen di bawah strategi transfer kalian minggu ini, Lur! 👇\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 4,
+   "cover": "covers/20261225_0011.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-25T00:12:26+07:00"
   }
  ]
 }
