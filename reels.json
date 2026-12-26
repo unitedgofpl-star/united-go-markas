@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261211_173115_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-11T17:31:15+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-11T17:31:15+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-12-11T17:31:15+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-11T17:31:17+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "AI tidak memberi naskah yang valid (gemini-flash-latest)",
-     "ok": false,
-     "t": "2026-12-11T17:31:59+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-11T17:32:00+07:00"
-  },
-  {
    "id": "20261212_173114_reels",
    "task": "reels",
    "kind": "reels",
@@ -803,7 +768,73 @@
    "facebook": "https://www.facebook.com/reel/4724553387864379",
    "dry_run": false,
    "finished": "2026-12-25T17:39:28+07:00"
+  },
+  {
+   "id": "20261226_173109_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-26T17:31:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-26T17:31:09+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-26T17:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling (football365.com)",
+     "ok": true,
+     "t": "2026-12-26T17:31:13+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"MU Incar Mantan Bintang Liverpool!\" · gaya TRANSFER: hook + 5 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T17:32:11+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 38 dtk",
+     "ok": true,
+     "t": "2026-12-26T17:32:39+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 5 foto berita/pemain, 4 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-26T17:41:10+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 39 dtk 1080×1920 dirender dengan Remotion (151 dtk)",
+     "ok": true,
+     "t": "2026-12-26T17:43:41+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-26T17:44:37+07:00"
+    }
+   ],
+   "error": null,
+   "title": "MU Incar Mantan Bintang Liverpool!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261226_174341.jpg",
+   "seconds": 39,
+   "instagram": "https://www.instagram.com/reel/DhaKndxtQ6v/",
+   "facebook": "https://www.facebook.com/reel/1248963741004580",
+   "dry_run": false,
+   "finished": "2026-12-26T17:44:37+07:00"
   }
  ],
- "updated": "2026-12-25T17:39:28+07:00"
+ "updated": "2026-12-26T17:44:37+07:00"
 }
