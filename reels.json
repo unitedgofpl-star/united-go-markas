@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261213_173108_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-13T17:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-13T17:31:08+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-12-13T17:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: 'Need new faces!' - How crucial will January window be for Man Utd? (skysports.com)",
-     "ok": true,
-     "t": "2026-12-13T17:31:10+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"Bursa Transfer Januari Penyelamat MU?\" · gaya DEBAT: hook + 4 adegan (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-13T17:32:09+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 34 dtk",
-     "ok": true,
-     "t": "2026-12-13T17:32:37+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 4 foto berita/pemain, 5 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-12-13T17:35:59+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (187 dtk)",
-     "ok": true,
-     "t": "2026-12-13T17:39:06+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-12-13T17:40:06+07:00"
-    }
-   ],
-   "error": null,
-   "title": "Bursa Transfer Januari Penyelamat MU?",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261213_173906.jpg",
-   "seconds": 34,
-   "instagram": "https://www.instagram.com/reel/Dg4rwzJT-GH/",
-   "facebook": "https://www.facebook.com/reel/2415337422375832",
-   "dry_run": false,
-   "finished": "2026-12-13T17:40:06+07:00"
-  },
-  {
    "id": "20261214_173131_reels",
    "task": "reels",
    "kind": "reels",
@@ -864,7 +798,73 @@
    "draft": true,
    "dry_run": true,
    "finished": "2026-12-27T13:44:22+07:00"
+  },
+  {
+   "id": "20261227_173119_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-27T17:31:19+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-27T17:31:19+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-27T17:31:19+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’ (football365.com)",
+     "ok": true,
+     "t": "2026-12-27T17:31:22+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Incaran Baru Lini Belakang MU!\" · gaya TRANSFER: hook + 4 adegan, kartu transfer (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T17:32:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 36 dtk",
+     "ok": true,
+     "t": "2026-12-27T17:33:45+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 0 foto berita/pemain, 6 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-27T17:34:59+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 37 dtk 1080×1920 dirender dengan Remotion (270 dtk)",
+     "ok": true,
+     "t": "2026-12-27T17:39:29+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-27T17:40:29+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Incaran Baru Lini Belakang MU!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261227_173929.jpg",
+   "seconds": 37,
+   "instagram": "https://www.instagram.com/reel/Dhcu7ojJWMs/",
+   "facebook": "https://www.facebook.com/reel/1568610371982140",
+   "dry_run": false,
+   "finished": "2026-12-27T17:40:29+07:00"
   }
  ],
- "updated": "2026-12-27T13:44:22+07:00"
+ "updated": "2026-12-27T17:40:29+07:00"
 }
