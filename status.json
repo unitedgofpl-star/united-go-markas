@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-27T06:33:03+07:00",
+ "updated": "2026-12-27T12:02:51+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261223_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-23T15:31:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-23T15:31:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-23T15:31:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jadwal Seru GW 17 FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T15:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-23T15:32:29+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-23T15:32:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T15:33:48+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jadwal Seru GW 17 FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Reds! Minggu ini GW 17 FPL bakal seru banget buat diramein. Dari laga kandang Villa sampai ujian tandang City ke markas Newcastle, semua butuh strategi transfer yang pas biar poin kalian nggak jeblok. Siapa nih pemain yang bakal kalian jadikan kapten pekan ini? Coba tulis di kolom komentar, ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #unitedgoid #fplind",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261223_1531.jpg",
-   "facebook": "102254338861969_1203303952088860",
-   "instagram": "18118686668328538",
-   "dry_run": false,
-   "finished": "2026-12-23T15:33:52+07:00"
-  },
   {
    "id": "20261223_1901_mu_news",
    "task": "post",
@@ -1273,6 +1216,75 @@
    "instagram": "18037743614881597",
    "dry_run": false,
    "finished": "2026-12-27T06:33:03+07:00"
+  },
+  {
+   "id": "20261227_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-27T12:01:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-27T12:01:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-27T12:01:14+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prediksi Line-Up MU vs Forest\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T12:01:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-27T12:01:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-27T12:01:51+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-27T12:01:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T12:02:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-27T12:02:51+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Prediksi Line-Up MU vs Forest",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Misi bangkit di Old Trafford, Reds! 🔴 Malam ini MU kedatangan tamu Nottingham Forest demi keluar dari zona merah klasemen Premier League. Ada kejutan dari racikan Mauricio Pochettino nih, termasuk soal posisi Marcus Rashford dan Bryan Mbeumo di lini depan. Kira-kira strategi baru ini bakal ampuh amankan tiga poin gak, Lur? Coba tulis prediksimu di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261227_1201.jpg",
+   "facebook": "102254338861969_1207229291696326",
+   "instagram": "17903829951397296",
+   "dry_run": false,
+   "finished": "2026-12-27T12:02:51+07:00"
   }
  ]
 }
