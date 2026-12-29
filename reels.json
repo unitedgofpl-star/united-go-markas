@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261215_173217_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-15T17:32:17+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:32 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-15T17:32:17+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-12-15T17:32:18+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' to takeover deal (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-15T17:32:19+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU TERANCAM DEGRADASI PARAH!\" · gaya DEBAT: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-15T17:33:47+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 28 dtk",
-     "ok": true,
-     "t": "2026-12-15T17:34:14+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 3 foto berita/pemain, 4 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-12-15T17:39:28+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 28 dtk 1080×1920 dirender dengan Remotion (212 dtk)",
-     "ok": true,
-     "t": "2026-12-15T17:43:00+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-12-15T17:44:00+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU TERANCAM DEGRADASI PARAH!",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261215_174300.jpg",
-   "seconds": 28,
-   "instagram": "https://www.instagram.com/reel/Dg91zG2vYb8/",
-   "facebook": "https://www.facebook.com/reel/2501207020409149",
-   "dry_run": false,
-   "finished": "2026-12-15T17:44:00+07:00"
-  },
-  {
    "id": "20261216_173120_reels",
    "task": "reels",
    "kind": "reels",
@@ -864,7 +798,73 @@
    "facebook": "https://www.facebook.com/reel/1679023490905831",
    "dry_run": false,
    "finished": "2026-12-28T17:41:38+07:00"
+  },
+  {
+   "id": "20261229_173202_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-29T17:32:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:32 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-29T17:32:02+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-29T17:32:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January (football365.com)",
+     "ok": true,
+     "t": "2026-12-29T17:32:04+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Keputusan Final Rashford di MU\" · gaya TRANSFER: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-29T17:33:23+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 30 dtk",
+     "ok": true,
+     "t": "2026-12-29T17:35:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 3 foto berita/pemain, 5 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-29T17:36:36+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 30 dtk 1080×1920 dirender dengan Remotion (224 dtk)",
+     "ok": true,
+     "t": "2026-12-29T17:40:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-29T17:41:25+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Keputusan Final Rashford di MU",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261229_174020.jpg",
+   "seconds": 30,
+   "instagram": "https://www.instagram.com/reel/Dhh4oE4ioUE/",
+   "facebook": "https://www.facebook.com/reel/1113893845006228",
+   "dry_run": false,
+   "finished": "2026-12-29T17:41:25+07:00"
   }
  ],
- "updated": "2026-12-28T17:41:38+07:00"
+ "updated": "2026-12-29T17:41:25+07:00"
 }
