@@ -1,76 +1,7 @@
 {
- "updated": "2026-12-29T20:32:02+07:00",
+ "updated": "2026-12-30T06:02:43+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261227_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-27T12:01:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-27T12:01:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-27T12:01:14+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Prediksi Line-Up MU vs Forest\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-27T12:01:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-27T12:01:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-27T12:01:51+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-27T12:01:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-27T12:02:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-27T12:02:51+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Prediksi Line-Up MU vs Forest",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Misi bangkit di Old Trafford, Reds! 🔴 Malam ini MU kedatangan tamu Nottingham Forest demi keluar dari zona merah klasemen Premier League. Ada kejutan dari racikan Mauricio Pochettino nih, termasuk soal posisi Marcus Rashford dan Bryan Mbeumo di lini depan. Kira-kira strategi baru ini bakal ampuh amankan tiga poin gak, Lur? Coba tulis prediksimu di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261227_1201.jpg",
-   "facebook": "102254338861969_1207229291696326",
-   "instagram": "17903829951397296",
-   "dry_run": false,
-   "finished": "2026-12-27T12:02:51+07:00"
-  },
   {
    "id": "20261227_1531_engagement_poll",
    "task": "post",
@@ -1160,6 +1091,22 @@
    "instagram": "18137605933747975",
    "dry_run": false,
    "finished": "2026-12-29T20:32:02+07:00"
+  },
+  {
+   "id": "20261230_0602_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-30T06:02:25+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 29 Dec 2026",
+     "ok": true,
+     "t": "2026-12-30T06:02:42+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-30T06:02:43+07:00"
   }
  ]
 }
