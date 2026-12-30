@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261216_173120_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-16T17:31:20+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-16T17:31:20+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-12-16T17:31:20+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: Mason Mount gives verdict on 'brilliant' rising star at Manchester United (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-16T17:31:23+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "AI tidak memberi naskah yang valid (gemini-flash-lite-latest)",
-     "ok": false,
-     "t": "2026-12-16T17:32:38+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-16T17:32:38+07:00"
-  },
-  {
    "id": "20261217_173133_reels",
    "task": "reels",
    "kind": "reels",
@@ -864,7 +829,73 @@
    "facebook": "https://www.facebook.com/reel/1113893845006228",
    "dry_run": false,
    "finished": "2026-12-29T17:41:25+07:00"
+  },
+  {
+   "id": "20261230_173110_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-30T17:31:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-30T17:31:10+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2026-12-30T17:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Arsenal told to hijack Man Utd to sign Viktor Gyokeres upgrade in ‘frightening’ January double deal (football365.com)",
+     "ok": true,
+     "t": "2026-12-30T17:31:12+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Arsenal Disuruh Tikung MU Rebut Striker\" · gaya TRANSFER: hook + 5 adegan, kartu transfer (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-30T17:32:10+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 42 dtk",
+     "ok": true,
+     "t": "2026-12-30T17:33:20+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 5 foto berita/pemain, 5 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-30T17:41:58+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 43 dtk 1080×1920 dirender dengan Remotion (433 dtk)",
+     "ok": true,
+     "t": "2026-12-30T17:49:11+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-30T17:49:55+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Arsenal Disuruh Tikung MU Rebut Striker",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261230_174911.jpg",
+   "seconds": 43,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1934803377694844",
+   "dry_run": false,
+   "finished": "2026-12-30T17:49:55+07:00"
   }
  ],
- "updated": "2026-12-29T17:41:25+07:00"
+ "updated": "2026-12-30T17:49:55+07:00"
 }
