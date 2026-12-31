@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261217_173133_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-17T17:31:33+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-17T17:31:33+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-12-17T17:31:33+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd transfer: Schlotterbeck responds to Vivell about Old Trafford move after discussions (football365.com)",
-     "ok": true,
-     "t": "2026-12-17T17:31:34+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "AI tidak memberi naskah yang valid (cadangan)",
-     "ok": false,
-     "t": "2026-12-17T17:33:02+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-17T17:33:03+07:00"
-  },
-  {
    "id": "20261218_173126_reels",
    "task": "reels",
    "kind": "reels",
@@ -895,7 +860,73 @@
    "facebook": "https://www.facebook.com/reel/1934803377694844",
    "dry_run": false,
    "finished": "2026-12-30T17:49:55+07:00"
+  },
+  {
+   "id": "20261231_173134_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2026-12-31T17:31:34+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2026-12-31T17:31:34+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2026-12-31T17:31:35+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision (football365.com)",
+     "ok": true,
+     "t": "2026-12-31T17:31:36+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Jual Rashford Di Januari?\" · gaya TRANSFER: hook + 5 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-31T17:32:41+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 36 dtk",
+     "ok": true,
+     "t": "2026-12-31T17:33:17+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 3 foto berita/pemain, 6 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2026-12-31T17:40:34+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 36 dtk 1080×1920 dirender dengan Remotion (188 dtk)",
+     "ok": true,
+     "t": "2026-12-31T17:43:42+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2026-12-31T17:44:35+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Jual Rashford Di Januari?",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20261231_174342.jpg",
+   "seconds": 36,
+   "instagram": "https://www.instagram.com/reel/DhnCmDgRE2_/",
+   "facebook": "https://www.facebook.com/reel/1932476727769662",
+   "dry_run": false,
+   "finished": "2026-12-31T17:44:35+07:00"
   }
  ],
- "updated": "2026-12-30T17:49:55+07:00"
+ "updated": "2026-12-31T17:44:35+07:00"
 }
