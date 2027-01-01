@@ -1,71 +1,7 @@
 {
- "updated": "2027-01-01T15:32:54+07:00",
+ "updated": "2027-01-01T19:04:31+07:00",
  "brand": "@unitedgo.id",
  "runs": [
-  {
-   "id": "20261229_1718_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-29T17:18:27+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 17:18 WIB: Kabar MU — topik: Cristiano Ronaldo",
-     "ok": true,
-     "t": "2026-12-29T17:18:27+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-29T17:18:30+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Terbaru Sang Legenda\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-29T17:19:54+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 0 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-29T17:21:40+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-29T17:21:56+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-29T17:21:56+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-29T17:21:56+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "Cristiano Ronaldo",
-   "gw": 18,
-   "title": "Update Terbaru Sang Legenda",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada yang masih kangen aksi Si CR7 di lapangan hijau enggak nih, Reds? Ngomong-ngomong soal masa depan, Ronaldo belum lama ini ngasih update penting soal kariernya yang bikin penasaran fans. Kira-kira bakal terus main sampai cetak rekor atau gimana ya? Coba tulis pendapat kalian di komentar!\n\n📰 Sumber: football365.com, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLInd",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "cover": "covers/20261229_1718.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-29T17:21:59+07:00"
-  },
   {
    "id": "20261229_1742_mu_news",
    "kind": "mu_news",
@@ -1202,6 +1138,75 @@
    "instagram": "18115205429577358",
    "dry_run": false,
    "finished": "2027-01-01T15:32:54+07:00"
+  },
+  {
+   "id": "20270101_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2027-01-01T19:01:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2027-01-01T19:01:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 344 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2027-01-01T19:01:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bruno Fernandes Rawan Pergi\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-01T19:02:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2027-01-01T19:03:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2027-01-01T19:03:35+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2027-01-01T19:03:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-01T19:04:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2027-01-01T19:04:31+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Bruno Fernandes Rawan Pergi",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, Red Devils lagi diancam skenario nyesek nih, Boys! Kapten andalan kita, Bruno Fernandes, ternyata masih punya potensi besar buat cabut di masa depan meskipun klub udah ngaktifin klausul perpanjangan kontraknya sampai 2028. Fabrizio Romano bilang kalau usaha MU ngiket sang gelandang sejauh ini belum sepenuhnya aman dari ancaman hengkang. Gimana nih menurut kalian, sanggup gak MU pertahanin kaptennya? Coba komen di bawah!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.co",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20270101_1901.jpg",
+   "facebook": "102254338861969_1212786581140597",
+   "instagram": "18002082456117564",
+   "dry_run": false,
+   "finished": "2027-01-01T19:04:31+07:00"
   }
  ]
 }
