@@ -1,41 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261218_173126_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-18T17:31:26+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-18T17:31:26+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
-     "ok": true,
-     "t": "2026-12-18T17:31:26+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 1 (Berita Terbaru) — berita: 'I want to be involved' - Will Pochettino have final say on Man Utd transfers? (skysports.com)",
-     "ok": true,
-     "t": "2026-12-18T17:31:27+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "AI tidak memberi naskah yang valid (cadangan)",
-     "ok": false,
-     "t": "2026-12-18T17:32:58+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-18T17:32:59+07:00"
-  },
-  {
    "id": "20261219_173127_reels",
    "task": "reels",
    "kind": "reels",
@@ -926,7 +891,73 @@
    "facebook": "https://www.facebook.com/reel/1932476727769662",
    "dry_run": false,
    "finished": "2026-12-31T17:44:35+07:00"
+  },
+  {
+   "id": "20270101_173119_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2027-01-01T17:31:19+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2027-01-01T17:31:19+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Berita Terbaru",
+     "ok": true,
+     "t": "2027-01-01T17:31:20+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 1 (Berita Terbaru) — berita: Five Manchester United transfers could be agreed today (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2027-01-01T17:31:21+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Lima Pemain MU Bisa Hengkang Hari Ini!\" · gaya TRANSFER: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-01T17:32:42+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 33 dtk",
+     "ok": true,
+     "t": "2027-01-01T17:34:02+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 4 foto berita/pemain, 3 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2027-01-01T17:39:30+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (189 dtk)",
+     "ok": true,
+     "t": "2027-01-01T17:42:38+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2027-01-01T17:43:22+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Lima Pemain MU Bisa Hengkang Hari Ini!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20270101_174238.jpg",
+   "seconds": 34,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1799344651809168",
+   "dry_run": false,
+   "finished": "2027-01-01T17:43:22+07:00"
   }
  ],
- "updated": "2026-12-31T17:44:35+07:00"
+ "updated": "2027-01-01T17:43:22+07:00"
 }
