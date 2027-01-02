@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "id": "20261219_173127_reels",
-   "task": "reels",
-   "kind": "reels",
-   "label": "Reels harian",
-   "started": "2026-12-19T17:31:27+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift Reels 17:31 WIB (langsung)",
-     "ok": true,
-     "t": "2026-12-19T17:31:27+07:00"
-    },
-    {
-     "agent": "manager",
-     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
-     "ok": true,
-     "t": "2026-12-19T17:31:27+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Video 3 (Transfer & Opini) — berita: Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers greenlit (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-19T17:31:29+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Naskah \"MU TERANCAM JURU KUNCI PARAH\" · gaya BREAKING: hook + 4 adegan, kartu angka (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-19T17:32:27+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Suara narator Ardi · 33 dtk",
-     "ok": true,
-     "t": "2026-12-19T17:32:49+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Visual: 4 foto berita/pemain, 4 klip video, 0 latar desain",
-     "ok": true,
-     "t": "2026-12-19T17:38:44+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Video 34 dtk 1080×1920 dirender dengan Remotion (430 dtk)",
-     "ok": true,
-     "t": "2026-12-19T17:45:53+07:00"
-    },
-    {
-     "agent": "reels",
-     "msg": "Tayang di Instagram & Facebook Reels",
-     "ok": true,
-     "t": "2026-12-19T17:46:59+07:00"
-    }
-   ],
-   "error": null,
-   "title": "MU TERANCAM JURU KUNCI PARAH",
-   "llm": "gemini-flash-lite-latest",
-   "cover": "covers/reels_20261219_174553.jpg",
-   "seconds": 34,
-   "instagram": "https://www.instagram.com/reel/DhIJT1YKv7P/",
-   "facebook": "https://www.facebook.com/reel/1857499108849883",
-   "dry_run": false,
-   "finished": "2026-12-19T17:46:59+07:00"
-  },
-  {
    "id": "20261220_173128_reels",
    "task": "reels",
    "kind": "reels",
@@ -957,7 +891,73 @@
    "facebook": "https://www.facebook.com/reel/1799344651809168",
    "dry_run": false,
    "finished": "2027-01-01T17:43:22+07:00"
+  },
+  {
+   "id": "20270102_173124_reels",
+   "task": "reels",
+   "kind": "reels",
+   "label": "Reels harian",
+   "started": "2027-01-02T17:31:24+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift Reels 17:31 WIB (langsung)",
+     "ok": true,
+     "t": "2027-01-02T17:31:24+07:00"
+    },
+    {
+     "agent": "manager",
+     "msg": "Format video hari ini dipilih otomatis: Transfer & Opini",
+     "ok": true,
+     "t": "2027-01-02T17:31:25+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Video 3 (Transfer & Opini) — berita: Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in' (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2027-01-02T17:31:25+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Naskah \"Peminjaman Chido Obi Resmi Dibatalkan!\" · gaya TRANSFER: hook + 4 adegan, kartu pemain (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-02T17:32:23+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Suara narator Ardi · 35 dtk",
+     "ok": true,
+     "t": "2027-01-02T17:33:01+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Visual: 2 foto berita/pemain, 4 klip video, 0 latar desain",
+     "ok": true,
+     "t": "2027-01-02T17:37:11+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Video 36 dtk 1080×1920 dirender dengan Remotion (173 dtk)",
+     "ok": true,
+     "t": "2027-01-02T17:40:04+07:00"
+    },
+    {
+     "agent": "reels",
+     "msg": "Tayang di Instagram & Facebook Reels",
+     "ok": true,
+     "t": "2027-01-02T17:40:56+07:00"
+    }
+   ],
+   "error": null,
+   "title": "Peminjaman Chido Obi Resmi Dibatalkan!",
+   "llm": "gemini-flash-lite-latest",
+   "cover": "covers/reels_20270102_174004.jpg",
+   "seconds": 36,
+   "instagram": "https://www.instagram.com/reel/DhsLxCLTZU6/",
+   "facebook": "https://www.facebook.com/reel/1563016789021764",
+   "dry_run": false,
+   "finished": "2027-01-02T17:40:56+07:00"
   }
  ],
- "updated": "2027-01-01T17:43:22+07:00"
+ "updated": "2027-01-02T17:40:56+07:00"
 }
